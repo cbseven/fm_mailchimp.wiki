@@ -36,3 +36,6 @@ Copy the entire 'mailchimp' folder into your own solution and use the scripts in
 }`
 
 where **JSON** is the stuff you're interested in. You'll need to parse the JSON yourself (Anders Monson has a [great article](https://www.soliantconsulting.com/blog/parsing-json-filemaker-16/) on using the built-in FileMaker functions to do just that).
+
+# Send Feedback, Bug Reports, and Feature Ideas
+If you've got a bug report or feature idea, please submit it on the [Issues Tab](https://github.com/cbseven/fm_mailchimp/issues). 
