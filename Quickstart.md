@@ -4,7 +4,8 @@ If you don't yet have a Mailchimp account, you'll need to create one. Navigate t
 # Generate an API Key
 At mailchimp.com, navigate to your 'Account' settings page and select 'Extras/API keys'. In the 'Your API keys' section, select 'Create an API Key'. Copy this new API Key, it'll look something like this: 
 
-6dw48220578n31cb5bd02966445e6c2c-us16  <== don't use this key, it won't work!
+6dw48220578n31cb5bd02966445e6c2c-us16
+> (don't use this key, it won't work!)
 
 # Configure MailchimpModule.fmp12
 Download the latest version of MailchimpModule.fmp12 from this repository and open it with FileMaker Pro (v18+). 
