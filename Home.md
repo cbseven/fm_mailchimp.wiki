@@ -1,4 +1,5 @@
-Check out the [Quickstart](https://github.com/cbseven/fm_mailchimp/wiki/Quickstart)!
+# How do I get started?
+If you're not a fan of reading documentation, you should at least take a quick look at the [Quickstart](https://github.com/cbseven/fm_mailchimp/wiki/Quickstart) page.
 
 # Why Integrate your FileMaker system with Mailchimp?
 While Mailchimp suggests that you use their very cool emailing platform as your CRM, and many FileMaker developers will tell you that they can build some sophisticated emailing tools in your FileMaker system, both of these approaches are likely flawed. Why not play to the strengths of these two platforms and get the best of both worlds? Mailchimp can help you with email deliverability, has a built-in "unsubscribe" feature, can help you deal with compliance issues like GDPR, and has some sophisticated automation tools to help build and maintain your audience. FileMaker can help you with custom workflows, has unparalleled flexibility, and (for many organizations) is often the authoritative data source for your business-critical data. With some discrete connections between these two systems, we can let them do what they do best without a lot of data management overhead.
