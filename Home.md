@@ -15,9 +15,11 @@ With fm_mailchimp, it's easy to build tight integration between these two system
 # Best Practices
 ## Use a Single Audience in Mailchimp
 Most organizations can get by with a single Mailchimp "audience". Coupling your audience with a single contacts table in your FileMaker system is the simplest and easiest way to get started, and will work for all but the most complex organizations. This doesn't mean that you're always mailing the entire audience, there are ways to segment your audience to do more targeted outreach based on data stored in Mailchimp and in your FileMaker system (more on that later).
-## Use Groups in Mailchimp to allow audience members to self-select based on criteria that they choose.
-For example, if you're running a Mailchimp campaign for your local cycling club, you might allow members to choose whether they're interested in cyclocross, mountain biking, road cycling or triathlon. Giving audience members control over what types of communications they might receive helps to build stronger relationships with your customers. If having this groups data in your FileMaker system would be useful, use fm_mailchimp to grab groups data for your audience members and write it into your FileMaker system.
-## Use Tags in Mailchimp to segment audience members based on criteria that you want total control over.
-For example, you want to flag some of your donors as "major donor" so that you can prepare targeted email to this sub-group. This is a flag that only you can see but can be used to target a specific group of audience members. Use fm_mailchimp to push tags to audience members in Mailchimp based on data stored in your FileMaker system.
-## Push new contacts created in FileMaker to your Mailchimp audience.
-When you create a new contact in FileMaker, push that contact to your Mailchimp audience using fm_mailchimp.
+## Mailchimp Groups
+Use Groups in Mailchimp to allow audience members to self-select based on criteria that they choose. For example, if you're running a Mailchimp campaign for your local cycling club, you might allow members to choose whether they're interested in cyclocross, mountain biking, road cycling or triathlon. Giving audience members control over what types of communications they might receive helps to build stronger relationships with your customers. If having this groups data in your FileMaker system would be useful, use fm_mailchimp to grab groups data for your audience members and write it into your FileMaker system.
+## Mailchimp Tags
+Use Tags in Mailchimp to segment audience members based on criteria that you want total control over. For example, you want to flag some of your donors as "major donor" so that you can prepare targeted email to this sub-group. This is a flag that only you can see but can be used to target a specific group of audience members. Use fm_mailchimp to push tags to audience members in Mailchimp based on data stored in your FileMaker system.
+## Push FileMaker Contacts to Mailchimp.
+Push new contacts created in FileMaker to your Mailchimp audience. When you create a new contact in FileMaker, push that contact to your Mailchimp audience using fm_mailchimp.
+## Pull Mailchimp Members to FileMaker Contacts
+If new members get created in Mailchimp (e.g. via a sign up form), pull those contacts down into your FileMaker system periodically.
